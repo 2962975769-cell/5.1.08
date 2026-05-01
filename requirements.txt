@@ -1,0 +1,19 @@
+# 智能个人衣橱管理与穿搭推荐系统
+# 依赖包列表
+
+# 核心依赖
+PyQt5>=5.15.0
+opencv-python>=4.5.0
+numpy>=1.19.0
+Pillow>=8.0.0
+requests>=2.25.0
+
+# 数据可视化（用于使用频率分析）
+matplotlib>=3.3.0
+pandas>=1.1.0
+
+# 图像处理增强
+scikit-image>=0.18.0
+
+# 数据验证
+python-dateutil>=2.8.0
